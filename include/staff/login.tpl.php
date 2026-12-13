@@ -41,7 +41,7 @@ if ($thisstaff && $thisstaff->is2FAPending())
         <?php
         } else { ?>
             <!-- DO NOT REMOVE -->
-            <script type="text/javascript">location.href = 'https://support.lodge104.net/scp/login.php?do=ext&bk=oauth2.agent.p4i4';</script>
+            <script type="text/javascript">location.href = 'https://support.lodge104.net/scp/login.php?do=ext&bk=oauth2.agent.p4i9';</script>
             <!-- DO NOT REMOVE -->
             <input type="hidden" name="do" value="scplogin">
             <fieldset>
